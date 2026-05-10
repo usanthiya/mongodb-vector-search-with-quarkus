@@ -1,0 +1,11 @@
+com\example\vectorsearch\request\GeminiRequest$Content.class
+com\example\vectorsearch\request\GeminiRequest.class
+com\example\vectorsearch\response\GeminiResponse$Embedding.class
+com\example\vectorsearch\gateway\GeminiAIGatewayImpl.class
+com\example\vectorsearch\config\GeminiConfig.class
+com\example\vectorsearch\gateway\GeminiAIGateway.class
+com\example\vectorsearch\request\GeminiRequest$Part.class
+com\example\vectorsearch\service\ListingService.class
+com\example\vectorsearch\gateway\GeminiClient.class
+com\example\vectorsearch\ListingResource.class
+com\example\vectorsearch\response\GeminiResponse.class

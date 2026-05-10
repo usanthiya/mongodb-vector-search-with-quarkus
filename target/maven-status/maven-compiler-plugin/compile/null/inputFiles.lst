@@ -1,0 +1,8 @@
+D:\Personal\Learning\Vector Search\mongodb-vector-search-with-quarkus\src\main\java\com\example\vectorsearch\gateway\GeminiAIGatewayImpl.java
+D:\Personal\Learning\Vector Search\mongodb-vector-search-with-quarkus\src\main\java\com\example\vectorsearch\gateway\GeminiAIGateway.java
+D:\Personal\Learning\Vector Search\mongodb-vector-search-with-quarkus\src\main\java\com\example\vectorsearch\request\GeminiRequest.java
+D:\Personal\Learning\Vector Search\mongodb-vector-search-with-quarkus\src\main\java\com\example\vectorsearch\gateway\GeminiClient.java
+D:\Personal\Learning\Vector Search\mongodb-vector-search-with-quarkus\src\main\java\com\example\vectorsearch\response\GeminiResponse.java
+D:\Personal\Learning\Vector Search\mongodb-vector-search-with-quarkus\src\main\java\com\example\vectorsearch\ListingResource.java
+D:\Personal\Learning\Vector Search\mongodb-vector-search-with-quarkus\src\main\java\com\example\vectorsearch\config\GeminiConfig.java
+D:\Personal\Learning\Vector Search\mongodb-vector-search-with-quarkus\src\main\java\com\example\vectorsearch\service\ListingService.java
